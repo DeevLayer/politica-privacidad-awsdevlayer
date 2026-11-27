@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://TU-USUARIO.github.io/TU-PROYECTO/sitemap.xml
+Sitemap: https://deevlayer.github.io/politica-privacidad-awsdevlayer/Notalia/sitemap.xml

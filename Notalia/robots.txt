@@ -1,0 +1,5 @@
+# Notalia legal pages: everything is public and indexable.
+User-agent: *
+Allow: /
+
+Sitemap: https://TU-USUARIO.github.io/TU-PROYECTO/sitemap.xml
